@@ -18,6 +18,7 @@ This repository allows you to sync your custom skills, workflows, and guidelines
 | **`skill-evolve`** | Retrospective, review learning, refine skills | Turns post-mortems and debugging sessions into durable, updated skill improvements. |
 | **`debug-error`** | `/debug-error`, investigate failures, regressions, and incidents | Reproduces failures, tests hypotheses, traces root causes, and verifies minimal fixes. |
 | **`pro-implementation`** | `/pro-implementation`, implement features or refactors | Delivers scoped, maintainable changes with security, failure handling, and test verification. |
+| **`codebase-mastery`** | `/codebase-mastery`, learn a repository, project interview prep | Repository-grounded learning, runtime tracing, production architecture defence, and demonstrated mastery. |
 
 ---
 
